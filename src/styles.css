@@ -1,0 +1,142 @@
+.container{
+   display: grid;
+   grid-template-columns: 1fr 2fr;
+   grid-template-rows: 50px 60px 270px 260px;
+   margin: 0px;
+   font-family: 'Courier New', Courier, monospace;
+   font-style: italic;
+}
+.todolist,.sidebar,.project{
+    background-color: ghostwhite;
+    margin: 0px;
+}
+.todolist{
+    grid-row:2/3;
+    grid-column:1/2;
+    display: grid;
+    justify-content: center;
+    padding: 15px;
+    
+}
+
+.sidebar{
+    grid-row:3/4;
+    grid-column: 1/2;
+     display: grid;
+    gap: 5px;
+    ;
+}
+
+
+.project{
+    grid-column: 1/2;
+    grid-row:4/5;
+    display: grid;
+    gap: 5px;
+    padding-bottom: 30px;
+}
+
+.folders{
+    text-align: center;
+}
+
+.heading{
+    grid-column:1/3;
+    grid-row:1/2;
+    background-color:gainsboro;
+    display: grid;
+    justify-content: center;
+}
+
+.taskForm{
+    grid-row:2/5;
+  grid-column:2/3;
+  background-color: whitesmoke;
+  padding: 20px;
+  gap: 2px;
+  justify-content: center;
+ 
+}
+#buttons>button{
+    background-color: grey;
+    gap: 10px;
+    margin-right: 5px;
+    border-radius: 10px;
+    width: 100px;
+   text-align: center;
+}
+
+#buttons{
+    display: flex;
+    justify-content: center;
+}
+
+input,textarea,select{
+    width: 400px;
+    border-radius: 10px;
+}
+
+button{
+    border-style:none;
+    background-color: ghostwhite;
+    
+}
+
+button:hover{
+    background-color: gainsboro;
+}
+
+input:hover,textarea:hover,select:hover{
+    background-color: gainsboro;
+}
+
+.taskForm {
+    display: none;
+    position: fixed;        
+    top: 50%;               
+    left: 50%;              
+    transform: translate(-50%, -50%);
+    background-color: whitesmoke;
+    padding: 20px;
+    gap: 2px;
+    justify-content: center;
+    z-index: 1000;          
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);  
+    width: 460px;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);  /* dark transparent background */
+    z-index: 999;   /* just below the form */
+}
+.taskList{
+ display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;;
+};
+
+.priority {
+    padding: 3px 10px;
+    border-radius: 10px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+.priority.low{
+    background-color: green;
+    color: white;
+}
+.priority.medium{
+    background-color: orange;
+    color: white;
+}
+.priority.high{
+    background-color: red;
+    color: white;
+}
